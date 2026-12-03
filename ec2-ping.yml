@@ -1,0 +1,7 @@
+---
+- name: Test EC2 Connection
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Check connection
+      ansible.builtin.ping:
